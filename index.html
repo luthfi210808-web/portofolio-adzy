@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Adzi Setiaji, siswa SMK Yadika Tanjungsari jurusan TKJ, IT Networking Enthusiast.">
+  <title>Adzi Setiaji | IT Networking Enthusiast</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@0.383.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <div class="loader" id="loader" aria-hidden="true"><div class="loader-bar"></div></div>
+
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner" aria-label="Navigasi utama">
+      <a href="#home" class="logo">Adzi<span>.</span>Setiaji</a>
+      <div class="nav-links" id="navLinks">
+        <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Ganti tema terang atau gelap">
+          <i data-lucide="moon" class="icon-moon"></i>
+          <i data-lucide="sun" class="icon-sun"></i>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="glow glow-b" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="role reveal-up" style="--d:.1s">IT Networking Enthusiast | SMK Student</p>
+          <h1 class="hero-title reveal-up" style="--d:.2s">Adzi <span class="gradient-text">Setiaji</span></h1>
+          <p class="hero-desc reveal-up" style="--d:.35s">
+            Siswa kelas XII Teknik Komputer dan Jaringan di SMK Yadika Tanjungsari. Saya tertarik pada jaringan komputer, instalasi kabel LAN, dan pengelolaan administrasi digital.
+          </p>
+          <div class="hero-actions reveal-up" style="--d:.5s">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="assets/CV-Adzi-Setiaji.pdf" class="btn btn-ghost" download>
+              <i data-lucide="download"></i> Download CV
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-up" style="--d:.3s">
+          <div class="photo-frame">
+            <img src="assets/images/profile.svg" alt="Foto profil Adzi Setiaji" width="400" height="500">
+          </div>
+          <div class="float-card fc-1"><i data-lucide="network"></i> Jaringan LAN</div>
+          <div class="float-card fc-2"><i data-lucide="table"></i> Microsoft Office</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <div class="section-head"><h2>About me</h2></div>
+          <div class="about-text">
+            <p>Saya Adzi Setiaji, siswa jurusan Teknik Komputer dan Jaringan (TKJ) kelas XII TKJ 2 di SMK Yadika Tanjungsari. Saya senang belajar hal-hal praktis di bidang IT, terutama yang berhubungan dengan jaringan dan perangkat komputer.</p>
+            <p>Selama Praktik Kerja Lapangan di BBGTK Jawa Barat, saya belajar menangani dokumen dan data secara teliti, mulai dari pengelolaan surat hingga pendataan barang.</p>
+          </div>
+        </div>
+
+        <div class="info-grid reveal" style="--d:.15s">
+          <div class="info-card">
+            <i data-lucide="graduation-cap"></i>
+            <h4>Sekolah</h4>
+            <p>SMK Yadika Tanjungsari</p>
+          </div>
+          <div class="info-card">
+            <i data-lucide="cpu"></i>
+            <h4>Jurusan</h4>
+            <p>Teknik Komputer dan Jaringan, XII TKJ 2</p>
+          </div>
+          <div class="info-card info-card--wide">
+            <i data-lucide="sparkles"></i>
+            <h4>Minat</h4>
+            <div class="interest-tags">
+              <span class="tag">Computer Networking</span>
+              <span class="tag">Instalasi LAN</span>
+              <span class="tag">Administrasi Digital</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Skills</h2>
+          <p>Kemampuan teknis dan nonteknis yang saya kembangkan selama sekolah dan PKL.</p>
+        </div>
+        <p class="sub-title reveal">Hard skills</p>
+        <div class="skills-grid" id="hardSkills"></div>
+        <p class="sub-title reveal" style="margin-top:64px">Soft skills</p>
+        <div class="soft-grid" id="softSkills"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Projects</h2>
+          <p>kegiatan dan proyek.</p>
+        </div>
+        <div class="skills-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Experience</h2>
+          <p>Perjalanan pendidikan dan pengalaman kerja lapangan.</p>
+        </div>
+        <div class="timeline">
+          <div class="tl-item reveal">
+            <div class="tl-card">
+              <p class="tl-date">Saat ini</p>
+              <h3>SMK Yadika Tanjungsari</h3>
+              <p class="muted">Jurusan Teknik Komputer dan Jaringan, XII TKJ 2</p>
+            </div>
+          </div>
+          <div class="tl-item reveal">
+            <div class="tl-card">
+              <p class="tl-date">2026</p>
+              <h3>Praktik Kerja Lapangan, BBGTK Jawa Barat</h3>
+              <ul>
+                <li>Membantu pengelolaan surat melalui aplikasi SINDE.</li>
+                <li>Melakukan pemindaian dokumen pegawai.</li>
+                <li>Melakukan pendataan dan pemindaian barcode barang BMN.</li>
+                <li>Melakukan praktik pembuatan kabel jaringan LAN.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Let's connect</h2>
+          <p>Hubungi saya lewat kanal di bawah atau kirim pesan melalui form.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-links reveal">
+            <a class="contact-card" href="https://wa.me/6281321382782" target="_blank" rel="noopener">
+              <i data-lucide="message-circle"></i>
+              <div><strong>WhatsApp</strong><span>0813-2138-2782</span></div>
+            </a>
+            <a class="contact-card" href="mailto:airlangga7761@gmail.com">
+              <i data-lucide="mail"></i>
+              <div><strong>Email</strong><span>airlangga7761@gmail.com</span></div>
+            </a>
+            <a class="contact-card" href="https://instagram.com/zyy_oio" target="_blank" rel="noopener">
+              <i data-lucide="instagram"></i>
+              <div><strong>Instagram</strong><span>@zyy_oio</span></div>
+            </a>
+            <a class="contact-card" href="https://github.com/ganti-username" target="_blank" rel="noopener">
+              <i data-lucide="github"></i>
+              <div><strong>GitHub</strong><span>Ganti dengan username GitHub</span></div>
+            </a>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Nama</label>
+              <input id="name" name="name" type="text" placeholder="Nama lengkap" autocomplete="name">
+              <span class="error"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="nama@email.com" autocomplete="email">
+              <span class="error"></span>
+            </div>
+            <div class="field">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu di sini"></textarea>
+              <span class="error"></span>
+            </div>
+            <button class="btn btn-primary" type="submit">Kirim pesan</button>
+            <p class="form-note">Validasi form berjalan di browser. Untuk mengirim pesan sungguhan, hubungkan form ke layanan backend atau pihak ketiga seperti Formspree, Google Apps Script, atau EmailJS.</p>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="logo">Adzi<span>.</span>Setiaji</a>
+        <p>&copy; <span id="year"></span> Adzi Setiaji. All rights reserved.</p>
+      </div>
+      <div class="socials">
+        <a class="icon-btn" href="https://instagram.com/zyy_oio" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a class="icon-btn" href="https://github.com/ganti-username" target="_blank" rel="noopener" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a class="icon-btn" href="mailto:airlangga7761@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+      </div>
+      <button class="icon-btn" id="backToTop" aria-label="Kembali ke atas"><i data-lucide="arrow-up"></i></button>
+    </div>
+  </footer>
+
+</body>
+</html>
